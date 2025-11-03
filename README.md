@@ -1,37 +1,43 @@
-# Smart Parking Management System
+Smart Parking Management System
 
-A console-based Java application for managing parking lot operations with automated fee calculation based on vehicle type and parking duration.
+A console-based Java application to manage parking lot operations.
 
-## 🚗 Project Overview
+Automatically calculates parking fees based on vehicle type and duration.
 
-This system allows parking lot administrators to:
-- Register vehicles entering the parking lot with timestamp
-- Remove vehicles and automatically calculate parking fees
-- View all currently parked vehicles
-- Support different vehicle types (car, bike, truck) with varying rates
+Project Overview
 
-## 🎯 Features
+Allows registering vehicles entering the parking lot with entry timestamp.
 
-- **Dynamic Vehicle Management**: Add and remove vehicles with real-time tracking
-- **Automated Fee Calculation**: Calculate fees based on:
-  - Vehicle type (Car: ₹100/hour, Bike: ₹50/hour, Truck: ₹200/hour)
-  - Parking duration (calculated in hours)
-- **Case-Insensitive Input**: Vehicle types are normalized to lowercase
-- **Time Tracking**: Uses Java's LocalDateTime API for precise entry/exit tracking
-- **User-Friendly Interface**: Console-based menu system
+Supports removing vehicles and automatically calculating fees.
 
-## 🛠️ Technologies Used
+Lists all parked vehicles.
 
-- **Language**: Java
-- **Data Structures**: ArrayList for dynamic vehicle storage
-- **Time API**: java.time.LocalDateTime and Duration
-- **Collections Framework**: List interface with ArrayList implementation
+Supports different vehicle types with different rates (Car, Bike, Truck).
 
-## 📋 System Requirements
+Features
 
-- Java Development Kit (JDK) 8 or higher
-- Command line or terminal access
+Add and remove vehicles with real-time tracking.
 
-## 🚀 How to Run
+Calculate fees based on vehicle type and parking duration.
 
-1. **Clone the repository**:
+Vehicle types input is case-insensitive.
+
+Uses Java LocalDateTime API for accurate time tracking.
+
+Simple console menu interface.
+
+Technologies Used
+
+Java programming language.
+
+ArrayList data structure for storing vehicles.
+
+Java Time API (LocalDateTime and Duration).
+
+How to Run
+
+Clone or download the repository.
+
+Compile the Java files using javac.
+
+Run the program from the command line.
