@@ -44,9 +44,24 @@ class Managevehicles
 	
 	Vehicle v= new Vehicle();
 	System.out.print("Enter Vehicle number: ");
-	v.vnumber=sc.nextLine();
+	String vnumber= sc.nextLine().toUpperCase();
+	if(!vnumber.matches("^[A-Z0-9]{5,12}$"))
+		{
+			System.out.println("Invalid vehicle number! Enter valid number.");
+			return;
+		}
+	v.vnumber=vnumber;
 	System.out.print("Enter Vehicle type (Car/Bike/Truck)");
-	v.vtype=sc.nextLine().toLowerCase();
+	String vtype=sc.nextLine().toLowerCase();
+	if(vtype.equals("car") || vtype.equals("bike") ||vtype.equals("truck"))
+	{
+	v.vtype=vtype;
+	}
+	else
+	{
+		System.out.println("Invalid vehicle type!");
+		return;
+	}
 	
 	v.entryTime= LocalDateTime.now();
 	vehicles.add(v);
@@ -55,7 +70,8 @@ class Managevehicles
 	void removevehicle()
 	{
 	System.out.print("Enter vehicle number to remove: ");
-	String vnumber=sc.nextLine(); 
+	
+	String vnumber=sc.nextLine().toUpperCase(); 
 	Vehicle removeVehicle=null;
 	for(Vehicle v:vehicles)
 	{
@@ -123,8 +139,15 @@ class Managevehicles
 			System.out.println("Press 1: To add vehicle\nPress 2: To Remove vehicle\nPress 3: To see all parked Vehicles\nPress 4: To Calculate Parking charge for a vehicle");
 			System.out.println("Press 0: To exit");
 			System.out.print("Choice: ");
+			try
+			{
 			choice= sc.nextInt();
 			sc.nextLine();
+			}catch(InputMismatchException e){
+				System.out.println("Invalid input.Please enter a number.");
+				sc.nextLine();
+				choice=-1;
+			}
 			switch(choice)
 			{
 				case 1: manager.addvehicle();
